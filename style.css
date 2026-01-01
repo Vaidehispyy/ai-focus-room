@@ -1,0 +1,85 @@
+:root {
+  --glow: rgba(255,255,255,0.15);
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(270deg, #0f2027, #203a43, #2c5364);
+  background-size: 600% 600%;
+  animation: gradientFlow 20s ease infinite;
+  font-family: Inter, sans-serif;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: inset 0 0 120px var(--glow);
+}
+
+@keyframes gradientFlow {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.container {
+  text-align: center;
+  width: 90%;
+  max-width: 700px;
+}
+
+#clock {
+  font-size: 4rem;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% { opacity: 0.6 }
+  50% { opacity: 1 }
+  100% { opacity: 0.6 }
+}
+
+#quote {
+  margin-top: 0.5rem;
+  min-height: 40px;
+  opacity: 0.85;
+}
+
+#breath {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: 2px solid white;
+  margin: 1rem auto;
+  opacity: 0;
+  animation: breathe 6s infinite;
+}
+
+@keyframes breathe {
+  0% { transform: scale(1) }
+  50% { transform: scale(1.4) }
+  100% { transform: scale(1) }
+}
+
+.waves span {
+  width: 4px;
+  height: 20px;
+  background: white;
+  display: inline-block;
+  margin: 2px;
+  animation: wave 1s infinite;
+}
+
+@keyframes wave {
+  0% { height: 10px }
+  50% { height: 30px }
+  100% { height: 10px }
+}
+
+select {
+  background: transparent;
+  color: white;
+  border: 1px solid white;
+  padding: 5px;
+  margin-bottom: 1rem;
+}

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AI Focus Room</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <div class="container">
+    <select id="mode">
+      <option value="deep">🌱 Deep Focus</option>
+      <option value="flow">🌊 Flow</option>
+      <option value="calm">🌙 Night Calm</option>
+    </select>
+
+    <div id="clock">00:00</div>
+    <div id="quote"></div>
+
+    <div id="breath"></div>
+
+    <div class="waves">
+      <span></span><span></span><span></span><span></span>
+    </div>
+
+    <canvas id="focusChart" width="600" height="200"></canvas>
+  </div>
+
+  <script src="quotes.js"></script>
+  <script src="ai-engine.js"></script>
+  <script src="chart.js"></script>
+  <script src="focus.js"></script>
+
+</body>
+</html>
